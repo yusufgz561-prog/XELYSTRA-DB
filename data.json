@@ -7,7 +7,12 @@
     }
   },
   "tokens": {},
-  "roleList": [],
+  "roleList": [
+    "FULLUP",
+    "RESELLER",
+    "ADMIN",
+    "OWNER"
+  ],
   "requests": {
     "my12671y2k8l9bg": {
       "seller": 5577316972,
